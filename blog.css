@@ -1,0 +1,303 @@
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f6f9f4;
+}
+/* HEADER */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #113D25;
+  padding: 1rem 2rem;
+}
+
+.navbar .logo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.8rem;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #A8E063;
+}
+
+.contact-btn {
+  background: #A8E063;
+  color: #113D25;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #CDE7B0;
+}
+
+
+
+
+
+/* FOOTER */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #113D25;
+  color: #FFFFFF;
+  padding: 2rem;
+  gap: 1rem;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 1rem;
+}
+
+.footer-top img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: #A8E063;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 2rem; /* space between items */
+  flex-wrap: wrap; /* wrap on smaller screens */
+  text-align: center;
+}
+
+.footer-bottom p,
+.footer-bottom .copyright {
+  color: #FFFFFF; /* keep text white */
+  margin: 0;       /* remove extra margin */
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar, .footer-top {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* our blogs card */
+
+.hero {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #F4FDE3;
+  border-radius: 15px;
+  max-width: 1000px;
+  margin: 2rem auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.hero img {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: #113D25;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #000000;
+  line-height: 1.7;
+}
+
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: rgba(250, 253, 242, 1); /* Fixed background color */
+  background-attachment: fixed; /* Make the background fixed */
+  padding: 0 2rem; /* Add some padding to the left and right sides */
+}
+
+/* BLOG FILTER BUTTONS */
+.filters {
+  display: flex;
+  justify-content: center;
+  margin: 0; /* no extra space */
+}
+
+.filter-card {
+  max-width: 1000px;  /* match blog grid width */
+  width: 100%;
+  background-color:#1b3a2f ;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  border: 2px solid #1b3a2f;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin: 0 auto; /* center the card */
+}
+
+.filter-btn {
+background-color: #1b3a2f; /* Dark green button background */
+color: #ffffff;
+border: 1px solid #809380; /* Light green border for buttons */
+padding: 0.5rem 1rem;
+border-radius: 4px;
+cursor: pointer;
+font-weight: 400;
+transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+background-color: #b2dc80; /* On hover, button becomes white */
+color: #1b3a2f; /* Text turns dark green *//
+}
+
+.filter-btn:focus {
+outline: 2px solid #4caf50; /* Focus ring for accessibility */
+}
+
+
+/* BLOG CARDS */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  gap: 20px;
+  max-width: 1000px;  /* same width as the first card */
+  margin: 0 auto;     /* center */
+  padding: 1rem 0;
+}
+
+.card {
+  background-color: rgba(246, 251, 233, 1); /* Light Green */
+  border: 1px solid #b2dc80; /* Green border */
+  padding: 1rem;
+  border-radius: 8px;
+ 
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  color: #113D25;
+  margin-top: 1rem;
+}
+
+.card-description {
+  font-size: 1rem;
+  color: #234338;
+  margin: 1rem 0;
+}
+
+.card h4 {
+  font-size: 1.1rem;
+  color: #000000; /* Text stays black */
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-decoration: underline;
+  text-decoration-color: rgba(203, 234, 123, 1); /* Green underline */
+  text-decoration-thickness: 2px;
+}
+
+
+.card .btn {
+  background-color: #A8E063;
+  color: #113D25;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.card .btn:hover {
+  background-color: #CDE7B0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-card {
+    width: 100%;
+  }
+}
